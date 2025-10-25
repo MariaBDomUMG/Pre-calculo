@@ -1,0 +1,9 @@
+1.Para el funcionamiento de la Programa en C++ deveran tener las bibliotecas de graphics.h (las que mande con anterioridad al grupo)
+2.Deben Ejecutar la el Programa "Funciones.dev"
+3.Si tienen problemas al ejecutar deberan tener el Programa de DevC++ o algun otro que les deje compilar el programa.
+
+Extras:
+El diseño del plano cartesiano está basado en la playlist de YouTubehttps://www.youtube.com/watch?v=6_8JZcSmsyg&list=PLFUBk0vf6VP9MxkjJAVVi4Qa07uzGd_9M  Sobre este diseño, se añadió funcionalidad para:
+- Graficar las líneas correspondientes a las ecuaciones.
+- Calcular y mostrar sus intersecciones.
+- Resolver el sistema de ecuaciones.
